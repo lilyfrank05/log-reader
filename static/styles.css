@@ -537,8 +537,12 @@ h1 {
 .context-panel-bg {
     grid-column: 2;
     grid-row: title / end;
-    background: #fafafa;
-    border-left: 1px solid #e0e0e0;
+    /* Tinted so the context pane stays identifiable even when it is expanded
+       to full width (the main pane is hidden then, so the left border alone
+       would be gone). Deliberately faint - a hint of the app's cool blue-grey,
+       not a highlight. */
+    background: #e9eef5;
+    border-left: 1px solid #d5dde7;
     margin: calc(-1 * var(--grid-pad)) calc(-1 * var(--grid-pad)) calc(-1 * var(--grid-pad)) 0;
     padding-right: var(--grid-pad);
 }
